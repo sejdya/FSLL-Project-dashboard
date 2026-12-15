@@ -23,6 +23,7 @@
       <a href="#" data-page="Distribution Tracking">⇩ <span>Distribution Tracking</span></a>
       <a href="#" data-page="MEAL & Indicators">▥ <span>MEAL & Indicators</span></a>
       <a href="#" data-page="Reports & Analytics">▤ <span>Reports & Analytics</span></a>
+      <a href="#" data-page="File Management">📁 <span>File Management</span></a>
       <a href="#" data-page="CFM / Feedback">☏ <span>CFM / Feedback</span></a>
       <a href="#" data-page="Settings">⚙ <span>Settings</span></a>
     </nav>
@@ -60,6 +61,30 @@
       </div>
       <article class="panel quick"><h3>Quick Links</h3><a data-page="Reports & Analytics">📊 Monthly Report <span>›</span></a><a data-page="Activity Monitoring">📅 Activity Plan <span>›</span></a><a data-page="Distribution Tracking">📦 Distribution Report <span>›</span></a><a data-page="MEAL & Indicators">🎯 MEAL Dashboard <span>›</span></a><a data-page="CFM / Feedback">💬 CFM Dashboard <span>›</span></a></article>
     </section>
+
+    <section class="panel file-library">
+      <div class="panel-head"><div><h3>File Management & Project Document Library</h3><p class="subtext">Browse project resources by category • Demo library</p></div><span class="file-tag">DEMO</span></div>
+      <div class="file-tools"><input id="fileSearch" type="search" placeholder="Search documents, reports, DIP, IPTT..."><select id="fileCategory"><option value="all">All categories</option><option>Excel Data & Reports</option><option>Project Documents</option><option>Monthly Reports</option><option>DIP & IPTT</option><option>Livestock</option><option>Agriculture</option><option>Aquaculture</option><option>LPG Support</option></select></div>
+      <div class="file-categories">
+        <button class="file-cat" data-filter="Excel Data & Reports">📊<b>Excel Data & Reports</b><small>Data sheets & tracking files</small></button>
+        <button class="file-cat" data-filter="Project Documents">📑<b>Project Documents</b><small>Guidelines, tools & fact sheets</small></button>
+        <button class="file-cat" data-filter="Monthly Reports">📅<b>Monthly Report Archive</b><small>Narrative & quantitative reports</small></button>
+        <button class="file-cat" data-filter="DIP & IPTT">🎯<b>DIP & IPTT</b><small>Plans, indicators & targets</small></button>
+      </div>
+      <div class="section-head"><h3>Intervention-wise Document Library</h3><span>Sample items</span></div>
+      <div class="document-list" id="documentList">
+        <div class="doc-row" data-category="Excel Data & Reports"><span class="doc-icon excel">XLS</span><div><b>Beneficiary Tracking Template.xlsx</b><small>Excel • Demo placeholder</small></div><span class="doc-category">Excel Data & Reports</span></div>
+        <div class="doc-row" data-category="Monthly Reports"><span class="doc-icon pdf">PDF</span><div><b>Monthly Project Report.pdf</b><small>PDF • Demo placeholder</small></div><span class="doc-category">Monthly Reports</span></div>
+        <div class="doc-row" data-category="DIP & IPTT"><span class="doc-icon doc">DOC</span><div><b>Project DIP & IPTT.docx</b><small>Planning & indicator tracking • Demo placeholder</small></div><span class="doc-category">DIP & IPTT</span></div>
+        <div class="doc-row" data-category="Livestock"><span class="doc-icon pdf">PDF</span><div><b>Livestock Distribution & Monitoring</b><small>Beneficiary verification and follow-up</small></div><span class="doc-category">Livestock</span></div>
+        <div class="doc-row" data-category="Agriculture"><span class="doc-icon excel">XLS</span><div><b>Agriculture Input Tracking Sheet</b><small>Seeds, tools, garden & crop monitoring</small></div><span class="doc-category">Agriculture</span></div>
+        <div class="doc-row" data-category="Aquaculture"><span class="doc-icon excel">XLS</span><div><b>Aquaculture Monitoring Report</b><small>Pond, fingerlings, feed & survival tracking</small></div><span class="doc-category">Aquaculture</span></div>
+        <div class="doc-row" data-category="LPG Support"><span class="doc-icon doc">DOC</span><div><b>LPG Distribution & Safe Use Checklist</b><small>Household verification & awareness follow-up</small></div><span class="doc-category">LPG Support</span></div>
+      </div>
+      <div class="upload-demo"><div><b>Choose files to preview</b><small>Files selected here are only previewed locally. To share downloads online, upload them to GitHub and add links in the document list.</small></div><label class="upload-btn">＋ Select Files<input id="localFiles" type="file" multiple hidden></label></div>
+      <div id="selectedFiles" class="selected-files"></div>
+    </section>
+
     <section class="panel recent"><div class="panel-head"><h3>Recent Activities</h3><span>Sample timeline</span></div><div class="timeline"><div><b>15 Dec 2026</b><p>Demo: LPG support distribution update</p></div><div><b>12 Dec 2026</b><p>Demo: Aquaculture monitoring visit completed</p></div><div><b>10 Dec 2026</b><p>Demo: Livestock beneficiary follow-up</p></div></div></section>
     <footer>IRB FSLL Project <span>Food Security and Livelihoods for Livable Lives</span><span>Cox’s Bazar, Bangladesh • Demo</span></footer>
   </main>
