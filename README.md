@@ -1,0 +1,1 @@
+Professional Dashboard for the IRB FSLL Project – Food Security, Livelihood & LPG support for FDMN in Bhasanchar. Includes project overview, livestock, agriculture, aquaculture, LPG support, MEAL monitoring, and data visualization.
