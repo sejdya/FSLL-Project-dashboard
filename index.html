@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>IRB FSLL Project | Dashboard Demo</title>
+<link rel="stylesheet" href="style.css">
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+<div class="app">
+  <aside class="sidebar" id="sidebar">
+    <div class="brand"><div class="brandmark">IRB</div><div><b>FSLL Project</b><small>Food Security & Livelihoods</small></div></div>
+    <nav>
+      <a class="active" href="#" data-page="Dashboard">⌂ <span>Dashboard</span></a>
+      <a href="#" data-page="Livestock">🐐 <span>Livestock</span></a>
+      <a href="#" data-page="Agriculture">🌱 <span>Agriculture</span></a>
+      <a href="#" data-page="Aquaculture">🐟 <span>Aquaculture</span></a>
+      <a href="#" data-page="LPG Support">♨ <span>LPG Support</span></a>
+      <hr>
+      <a href="#" data-page="Beneficiaries">♙ <span>Beneficiaries</span></a>
+      <a href="#" data-page="Activity Monitoring">▣ <span>Activity Monitoring</span></a>
+      <a href="#" data-page="Distribution Tracking">⇩ <span>Distribution Tracking</span></a>
+      <a href="#" data-page="MEAL & Indicators">▥ <span>MEAL & Indicators</span></a>
+      <a href="#" data-page="Reports & Analytics">▤ <span>Reports & Analytics</span></a>
+      <a href="#" data-page="CFM / Feedback">☏ <span>CFM / Feedback</span></a>
+      <a href="#" data-page="Settings">⚙ <span>Settings</span></a>
+    </nav>
+    <div class="sidebar-foot">Together for a<br>Resilient Community</div>
+  </aside>
+  <main>
+    <header class="topbar">
+      <button class="menu" id="menuBtn">☰</button>
+      <div><h1 id="pageTitle">Project Dashboard</h1><p>Food Security and Livelihoods for Livable Lives</p></div>
+      <div class="user"><span class="avatar">MR</span><div><b>Project User</b><small>Demo Dashboard</small></div></div>
+    </header>
+    <section class="hero">
+      <div class="hero-text"><span class="eyebrow">IRB • FSLL PROJECT</span><h2>Building resilient livelihoods<br>and stronger communities</h2><p>Project overview • Monitoring • Results</p></div>
+      <div class="hero-bubble">Livelihood<br><b>Resilience</b><br>Dignity</div>
+    </section>
+    <div class="notice">⚠ Demo dashboard — all figures and activities shown are sample data, not verified project results.</div>
+    <section class="kpis">
+      <article class="kpi blue"><div class="kpi-icon">♙</div><div><label>Total Beneficiaries</label><strong>2,500</strong><small>Unique participants / HHs</small></div></article>
+      <article class="kpi green"><div class="kpi-icon">✓</div><div><label>Activities Completed</label><strong>78%</strong><small>Planned vs completed</small></div></article>
+      <article class="kpi purple"><div class="kpi-icon">▥</div><div><label>Indicators Achieved</label><strong>65%</strong><small>DIP / IPTT progress</small></div></article>
+      <article class="kpi orange"><div class="kpi-icon">▣</div><div><label>Pending Activities</label><strong>12</strong><small>Require follow-up</small></div></article>
+    </section>
+    <section class="charts">
+      <article class="panel chart-panel"><div class="panel-head"><h3>Project Progress Overview</h3><select id="period"><option>Last 6 Months</option><option>Year to Date</option></select></div><canvas id="progressChart"></canvas></article>
+      <article class="panel chart-panel"><div class="panel-head"><h3>Intervention-wise Progress</h3></div><canvas id="sectorChart"></canvas></article>
+    </section>
+    <section class="lower">
+      <div class="interventions"><div class="section-head"><h3>Project Interventions</h3><span>Demo summary</span></div>
+        <div class="cards">
+          <article class="sector livestock"><div class="sector-image">🐐</div><div class="sector-title">Livestock</div><div class="sector-info"><b>982</b> Beneficiaries <span>85% progress</span></div><button data-page="Livestock">View Details →</button></article>
+          <article class="sector agriculture"><div class="sector-image">🌿</div><div class="sector-title">Agriculture</div><div class="sector-info"><b>1,020</b> Beneficiaries <span>80% progress</span></div><button data-page="Agriculture">View Details →</button></article>
+          <article class="sector aquaculture"><div class="sector-image">🐟</div><div class="sector-title">Aquaculture</div><div class="sector-info"><b>850</b> Beneficiaries <span>74% progress</span></div><button data-page="Aquaculture">View Details →</button></article>
+          <article class="sector lpg"><div class="sector-image">♨</div><div class="sector-title">LPG Support</div><div class="sector-info"><b>720</b> Beneficiaries <span>82% progress</span></div><button data-page="LPG Support">View Details →</button></article>
+        </div>
+      </div>
+      <article class="panel quick"><h3>Quick Links</h3><a data-page="Reports & Analytics">📊 Monthly Report <span>›</span></a><a data-page="Activity Monitoring">📅 Activity Plan <span>›</span></a><a data-page="Distribution Tracking">📦 Distribution Report <span>›</span></a><a data-page="MEAL & Indicators">🎯 MEAL Dashboard <span>›</span></a><a data-page="CFM / Feedback">💬 CFM Dashboard <span>›</span></a></article>
+    </section>
+    <section class="panel recent"><div class="panel-head"><h3>Recent Activities</h3><span>Sample timeline</span></div><div class="timeline"><div><b>15 Dec 2026</b><p>Demo: LPG support distribution update</p></div><div><b>12 Dec 2026</b><p>Demo: Aquaculture monitoring visit completed</p></div><div><b>10 Dec 2026</b><p>Demo: Livestock beneficiary follow-up</p></div></div></section>
+    <footer>IRB FSLL Project <span>Food Security and Livelihoods for Livable Lives</span><span>Cox’s Bazar, Bangladesh • Demo</span></footer>
+  </main>
+</div>
+<script src="script.js"></script>
+</body>
+</html>
